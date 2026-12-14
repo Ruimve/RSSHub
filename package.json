@@ -189,7 +189,7 @@
         "lint-staged": "17.3.0",
         "mockdate": "3.0.5",
         "msw": "2.15.0",
-        "node-network-devtools": "1.0.30",
+        "node-network-devtools": "2.0.0",
         "oxc-parser": "0.143.0",
         "oxfmt": "0.62.0",
         "oxlint": "1.77.0",
